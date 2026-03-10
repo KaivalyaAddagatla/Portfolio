@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo">MyPortfolio</h2>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section id="home" class="home">
+
+<div class="home-text">
+
+<h1>Hello, I'm <span>Kaivalya</span></h1>
+
+<h3>I am a <span id="typing"></span></h3>
+
+<p>I build responsive and modern websites using HTML, CSS and JavaScript.</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+
+</div>
+
+<div class="home-img">
+
+<img src="myphoto (2).jpeg">
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about-container">
+
+<div class="about-image">
+
+<img src="WhatsApp Image 2026-03-06 at 11.28.32 PM.jpeg">
+
+</div>
+
+<div class="about-text">
+
+<p>
+I am a passionate Frontend Developer who loves building modern,
+responsive and user-friendly websites.
+</p>
+
+<p>
+I enjoy designing clean UI and improving user experience
+using HTML, CSS, JavaScript and React.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills" class="skills">
+
+<h2 class="section-title">My Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill">
+<p>HTML</p>
+<div class="progress-bar">
+<div class="progress html"></div>
+</div>
+</div>
+
+<div class="skill">
+<p>CSS</p>
+<div class="progress-bar">
+<div class="progress css"></div>
+</div>
+</div>
+
+<div class="skill">
+<p>JavaScript</p>
+<div class="progress-bar">
+<div class="progress js"></div>
+</div>
+</div>
+
+<div class="skill">
+<p>React</p>
+<div class="progress-bar">
+<div class="progress react"></div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects" class="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="project-container">
+
+<div class="project-card">
+<h3>Portfolio Website</h3>
+<p>Responsive portfolio using HTML & CSS</p>
+</div>
+
+<div class="project-card">
+<h3>Landing Page</h3>
+<p>Modern landing page design</p>
+</div>
+
+<div class="project-card">
+<h3>Todo App</h3>
+<p>JavaScript Todo application</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Kaivalya | Frontend Developer</p>
+
+</footer>
+
+<!-- Typing Animation Script -->
+
+<script>
+
+const text = ["Frontend Developer","Web Designer","UI Developer"];
+
+let index = 0;
+let charIndex = 0;
+
+function typeEffect(){
+
+if(charIndex < text[index].length){
+
+document.getElementById("typing").textContent += text[index].charAt(charIndex);
+
+charIndex++;
+
+setTimeout(typeEffect,100);
+
+}
+
+else{
+
+setTimeout(eraseEffect,1500);
+
+}
+
+}
+
+function eraseEffect(){
+
+if(charIndex > 0){
+
+document.getElementById("typing").textContent =
+text[index].substring(0,charIndex-1);
+
+charIndex--;
+
+setTimeout(eraseEffect,50);
+
+}
+
+else{
+
+index++;
+
+if(index >= text.length) index = 0;
+
+setTimeout(typeEffect,200);
+
+}
+
+}
+
+typeEffect();
+
+</script>
+
+</body>
+</html>
